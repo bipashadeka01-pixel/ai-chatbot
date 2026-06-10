@@ -1,0 +1,42 @@
+INDUSTRIAL MACHINE MAINTENANCE MANUAL
+
+1. DAILY MAINTENANCE CHECKLIST
+- Inspect all machine guards and safety devices before startup
+- Check oil levels in hydraulic systems
+- Clean dust and debris from ventilation fans
+- Test emergency stop buttons for proper function
+- Lubricate moving parts as per maintenance schedule
+
+2. CONVEYOR BELT SYSTEM
+Operating speed: 0.5 to 3.0 meters per second
+Maximum load capacity: 500 kg per meter
+Belt tension must be checked every 200 operating hours
+Belt replacement is required every 5000 operating hours or when wear exceeds 20%
+Roller bearings must be greased every 500 hours
+
+3. HYDRAULIC SYSTEM SPECIFICATIONS
+Operating pressure: 100 to 250 bar
+Hydraulic oil type: ISO VG 46
+Oil change interval: every 2000 operating hours
+Filter replacement: every 500 operating hours
+Maximum oil temperature: 60°C
+
+4. ELECTRICAL PANEL MAINTENANCE
+Only qualified electricians may work on electrical panels.
+Panel inspections must occur every 6 months.
+Check for loose connections, corrosion, and overheating signs.
+Keep panel doors closed at all times during operation.
+Minimum clearance in front of panels: 1 meter
+
+5. TROUBLESHOOTING COMMON ISSUES
+Problem: Machine vibrating excessively
+Solution: Check and tighten all bolts, inspect bearings for wear, check belt alignment.
+
+Problem: Overheating motor
+Solution: Clean cooling fans, check ambient temperature, verify load does not exceed rated capacity.
+
+Problem: Hydraulic pressure drop
+Solution: Check for oil leaks, inspect pump for wear, verify filter is not clogged.
+
+Problem: Conveyor belt slipping
+Solution: Increase belt tension, check for oil contamination on belt surface, inspect drive pulley.

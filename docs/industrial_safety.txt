@@ -1,0 +1,34 @@
+INDUSTRIAL SAFETY PROTOCOL - MACHINE OPERATION
+
+1. PERSONAL PROTECTIVE EQUIPMENT (PPE)
+Always wear safety helmets, gloves, and steel-toed boots before entering the factory floor.
+Eye protection must be worn when operating drilling or grinding machines.
+High-visibility jackets are mandatory in forklift operating zones.
+
+2. LOCKOUT/TAGOUT PROCEDURE
+Before performing any maintenance on machinery, follow the lockout/tagout (LOTO) procedure.
+Step 1: Notify all affected workers before shutting down equipment.
+Step 2: Identify all energy sources (electrical, hydraulic, pneumatic).
+Step 3: Shut down the machine using the normal stopping procedure.
+Step 4: Isolate the equipment from all energy sources.
+Step 5: Apply lockout devices and tags to each energy isolation point.
+Step 6: Release or restrain all stored energy.
+Step 7: Verify isolation by attempting to start the machine.
+
+3. EMERGENCY PROCEDURES
+Emergency stop buttons are red and located at every workstation.
+In case of fire, activate the nearest fire alarm and evacuate immediately.
+Assembly point is located at the north gate parking area.
+First aid kits are located at every 50 meters along the production line.
+
+4. MACHINE OPERATING TEMPERATURES
+Injection molding machines operate between 180°C and 250°C.
+CNC machines must not exceed 80°C coolant temperature.
+Boilers must maintain pressure below 15 PSI during normal operation.
+If temperature exceeds limits, shut down immediately and notify supervisor.
+
+5. CHEMICAL HANDLING
+Always read the Material Safety Data Sheet (MSDS) before handling chemicals.
+Store flammable materials in designated fireproof cabinets.
+Never mix bleach with ammonia-based cleaners.
+Spill response kits are located near all chemical storage areas.
